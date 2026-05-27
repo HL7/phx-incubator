@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<specification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ciUrl="" defaultVersion="current" defaultWorkgroup="pharm" url="http://hl7.org/fhir/uv/phx-incubator">
+<version code="current" url=""/>
+<artifactPageExtension value="-definitions"/>
+<artifactPageExtension value="-examples"/>
+<artifactPageExtension value="-mappings"/>
+<artifact id="FormularyItem/formularyitemexample01" key="FormularyItem-formularyitemexample01" name=""/>
+<artifact id="StructureDefinition/FormularyItem" key="StructureDefinition-FormularyItem" name="Formulary Item"/>
+<artifact id="CodeSystem/formularyitem-status" key="CodeSystem-formularyitem-status" name="FormularyItem Status Codes"/>
+<artifact id="ValueSet/formularyitem-status" key="ValueSet-formularyitem-status" name="FormularyItem Status Codes ValueSet"/>
+<artifact id="List/FormularyItem-examples" key="List-FormularyItem-examples" name="FormularyItem-examples"/>
+<artifact id="SearchParameter/FormularyItem-identifier" key="SearchParameter-FormularyItem-identifier" name="FormularyItemIdentifierSearchParam"/>
+<artifact id="CodeSystem/seriousness-criteria" key="CodeSystem-seriousness-criteria" name="Seriousness Criteria Code System"/>
+<artifact id="ValueSet/seriousness-criteria" key="ValueSet-seriousness-criteria" name="Seriousness Criteria ValueSet"/>
+<page key="NA" name="(NA)"/>
+<page key="many" name="(many)"/>
+<page key="artifacts" name="Artifacts Summary"/>
+<page key="changes" name="Change Log"/>
+<page key="index" name="FHIR R6 Pharmacy Incubator"/>
+<page key="toc" name="Table of Contents"/>
+</specification>
