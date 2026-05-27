@@ -414,7 +414,7 @@
       <max value="*"/>
       <type>
         <code value="Reference"/>
-        <profile value="http://hl7.org/fhir/StructureDefinition/DocumentReference"/>
+        <targetProfile value="http://hl7.org/fhir/StructureDefinition/DocumentReference"/>
       </type>
     </element>
     <element id="FormularyItem.characteristic">
@@ -517,7 +517,7 @@
       <max value="1"/>
       <type>
         <code value="Reference"/>
-        <profile value="http://hl7.org/fhir/StructureDefinition/Coverage"/>
+        <targetProfile value="http://hl7.org/fhir/StructureDefinition/Coverage"/>
       </type>
     </element>
     <element id="FormularyItem.substitution">

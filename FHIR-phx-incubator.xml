@@ -4,8 +4,8 @@
 <artifactPageExtension value="-definitions"/>
 <artifactPageExtension value="-examples"/>
 <artifactPageExtension value="-mappings"/>
-<artifact id="FormularyItem/formularyitemexample01" key="FormularyItem-formularyitemexample01" name=""/>
 <artifact id="StructureDefinition/FormularyItem" key="StructureDefinition-FormularyItem" name="Formulary Item"/>
+<artifact id="FormularyItem/formularyitemexample01" key="FormularyItem-formularyitemexample01" name="FormularyItem Example"/>
 <artifact id="CodeSystem/formularyitem-status" key="CodeSystem-formularyitem-status" name="FormularyItem Status Codes"/>
 <artifact id="ValueSet/formularyitem-status" key="ValueSet-formularyitem-status" name="FormularyItem Status Codes ValueSet"/>
 <artifact id="List/FormularyItem-examples" key="List-FormularyItem-examples" name="FormularyItem-examples"/>

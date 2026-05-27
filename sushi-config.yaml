@@ -49,6 +49,9 @@ pages:
     title: Change Log
 
 resources:
+  FormularyItem/formularyitemexample01:
+    name: FormularyItem Example
+    description: An example FormularyItem resource for Penicillin
   List/FormularyItem-examples:
     description: A set of FormularyItem resource examples.
 
